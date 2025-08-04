@@ -1,0 +1,5 @@
+body { background: black; color: white; font-family: sans-serif; padding: 20px; }
+.album-list { list-style: none; padding: 0; }
+.album-list li { margin: 10px 0; }
+#music-toggle { position: fixed; bottom: 20px; right: 20px; background: none; color: white; border: none; font-size: 24px; cursor: pointer; }
+.host { position: absolute; bottom: 5px; right: 10px; font-size: 10px; }

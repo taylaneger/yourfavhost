@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>08082025 - Gather at Krakusa 1A</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<h1>08082025</h1>
+<a href="../index.html" style="color:white;">← Back</a>
+<div class="gallery">
+<!-- Drop your photos here -->
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const gallery = document.querySelector(".gallery");
+  const images = ['photo1.jpg', 'photo2.jpg']; // Replace with actual names
+  images.forEach(img => {
+    const wrapper = document.createElement("div");
+    wrapper.style.margin = "10px 0";
+    const image = document.createElement("img");
+    image.src = img;
+    image.style.width = "100%";
+    const download = document.createElement("a");
+    download.href = img;
+    download.download = "";
+    download.textContent = "Download";
+    download.style.color = "white";
+    download.style.display = "block";
+    wrapper.appendChild(image);
+    wrapper.appendChild(download);
+    gallery.appendChild(wrapper);
+  });
+});
+</script>
+</body>
+</html>
